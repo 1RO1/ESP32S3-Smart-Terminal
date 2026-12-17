@@ -1,0 +1,11 @@
+build/
+managed_components/
+sdkconfig.old
+*.bak
+*.log
+.vscode/
+.devcontainer/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1 @@
+GEN_CSRCS += _IMAGE_48_240x284.c _book_96_alpha_96x96.c _video_96_alpha_96x96.c _camera_96_alpha_96x96.c _briefcase_96_alpha_96x96.c _gamepad_96_alpha_96x96.c

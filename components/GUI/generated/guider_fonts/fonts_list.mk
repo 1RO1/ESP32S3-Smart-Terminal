@@ -1,0 +1,1 @@
+GEN_CSRCS += lv_font_montserratMedium_22.c lv_font_montserratMedium_30.c lv_font_montserratMedium_12.c lv_font_montserratMedium_16.c lv_font_SourceHanSerifSC_Regular_18.c lv_font_SourceHanSerifSC_Regular_24.c lv_font_Amiko_Regular_12.c lv_font_SourceHanSerifSC_Regular_16.c lv_font_montserratMedium_25.c lv_font_SourceHanSerifSC_Regular_20.c
